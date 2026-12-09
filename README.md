@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Tanushree 👋
 
-<!--
-**Tanushree-03-satnurkar/Tanushree-03-satnurkar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Sc. Computer Science student (2024-2027) from Nagpur,India.
+ I am working towards a career as a ** SOC Analyst**.
 
-Here are some ideas to get you started:
+## What I'm learning right now
+- Linux (command line)
+- Computer Networks
+- C/C++ programming
+- Cybersecurity Fundamentales
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- [cpp-practice]():C++ programs I wrote while learnig
+- [linux-notes]():my notes and commands
+
+## Connect with me
+- LinkedIn: https://www.linkedin.com/in/tanushree-satnurkar-7838a7387?utm_source=share_via&utm_content=profile&utm_medium=member_android
+- Email: tanu7nurkar@gmail.com`
+
